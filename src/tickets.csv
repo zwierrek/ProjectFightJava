@@ -1,0 +1,5 @@
+TicketNumber,PassengerName,PassengerSurname,FlightNumber,GateNumber,Departure_Airport,Arrival_Airport,Class,Price
+1001,Jan,Kowalski,SG-8709,A12,Delhi,Mumbai,Economy,5953
+1002,Anna,Nowak,SG-8157,B3,Delhi,Mumbai,Business,10200
+1003,Piotr,Wisniewski,I5-764,C7,Delhi,Mumbai,Economy,5956
+1004,Maria,Wojcik,UK-995,A2,Delhi,Mumbai,Economy,5955
